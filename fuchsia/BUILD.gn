@@ -1,0 +1,55 @@
+import("//build/cpp/sdk_shared_library.gni")
+import("//build/sdk/sdk_documentation.gni")
+
+source_set("opencl_dlopen") {
+  sources = [ "../loader/fuchsia/dlopen_fuchsia.h" ]
+
+  deps = [
+    "//sdk/lib/fdio",
+    "//zircon/system/ulib/service:service-llcpp",
+  ]
+}
+
+source_set("opencl_icd") {
+  include_dirs = [ "fuchsia" ]
+
+  defines = [ "CL_TARGET_OPENCL_VERSION=300" ]
+
+  sources = [
+    "../loader/adapters.h",
+    "../loader/icd.h",
+    "../loader/icd_dispatch.c",
+    "../loader/icd_dispatch.h",
+    "../loader/icd_dispatch_generated.c",
+    "../loader/icd_envars.h",
+    "../loader/icd_platform.h",
+  ]
+  public_deps = [ "//third_party/OpenCL-Headers:opencl_headers" ]
+}
+
+target("sdk_shared_library", "OpenCL") {
+  output_name = "OpenCL"
+  category = "partner"
+  libcxx_linkage = "static"
+  no_headers = true
+
+  include_dirs = [
+    "loader",
+    "loader/fuchsia",
+  ]
+
+  deps = [
+    ":opencl_dlopen",
+    ":opencl_icd",
+    "//sdk/lib/fdio",
+  ]
+
+  runtime_deps = [
+    "//sdk/lib/fdio:fdio_sdk",
+    "//zircon/system/ulib/trace-engine:trace-engine_sdk",
+  ]
+}
+
+group("fuchsia") {
+  deps = [ ":OpenCL" ]
+}
