@@ -1,0 +1,3 @@
+group("OpenCL-ICD-Loader") {
+  deps = [ "fuchsia" ]
+}
