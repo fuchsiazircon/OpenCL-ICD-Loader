@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f00dd8a4_1044ea8c",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-08T21:00:47Z",
+      "side": 1,
+      "message": "Also, please add license headers (matching e.g. the one above loader/icd.c) to the BUILD.gn files.",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0353dfda_64e725ba",
         "filename": "fuchsia/BUILD.gn",
         "patchSetId": 3
