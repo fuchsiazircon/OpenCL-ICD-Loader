@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0353dfda_64e725ba",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-08T20:34:36Z",
+      "side": 1,
+      "message": "sdk_shared_library(\"OpenCL\") {",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "760d0a65_a84e9201",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-08T20:34:36Z",
+      "side": 1,
+      "message": "We should try to avoid this dependency on trace-engine_sdk. It\u0027s probably not necessary.",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cd9d171_4c30ddfb",
+        "filename": "loader/fuchsia/dlopen_fuchsia.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-08T20:34:36Z",
+      "side": 1,
+      "message": "You should probably include dlopen_fuchsia.c in this change as well.",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
