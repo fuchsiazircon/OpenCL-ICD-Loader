@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd389f30_48a1247e",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T06:10:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f00dd8a4_1044ea8c",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0353dfda_64e725ba",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-11-08T20:34:36Z",
       "side": 1,
       "message": "sdk_shared_library(\"OpenCL\") {",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f64ee7a_0cbccbff",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T06:10:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0353dfda_64e725ba",
       "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -52,6 +88,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6482adba_4febe32a",
+        "filename": "fuchsia/BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T06:10:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "760d0a65_a84e9201",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3cd9d171_4c30ddfb",
@@ -65,6 +119,24 @@
       "writtenOn": "2021-11-08T20:34:36Z",
       "side": 1,
       "message": "You should probably include dlopen_fuchsia.c in this change as well.",
+      "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69c20323_1f57ca0c",
+        "filename": "loader/fuchsia/dlopen_fuchsia.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T06:10:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cd9d171_4c30ddfb",
       "revId": "ec32240df9600e9558ab401811176c690f3ddf58",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
