@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "111b2cc8_3290ad42",
+        "filename": "loader/fuchsia/icd_fuchsia.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2022-01-11T17:33:06Z",
+      "side": 1,
+      "message": "Please add a TODO here about adding a real implementation.",
+      "revId": "b186b4598ceb2782ae5f1ee9f98859d45f6741e9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
