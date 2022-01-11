@@ -22,6 +22,10 @@
 #include <fidl/fuchsia.opencl.loader/cpp/wire.h>
 #include <zircon/types.h>
 
+namespace opencl_loader {
+
+constexpr auto kTag = "opencl_loader";
+
 // Returns a singleton handle to the fuchsia.opencl.loader.Loader service. Does not transfer
 // ownership.
 fidl::WireSyncClient<fuchsia_opencl_loader::Loader>& get_opencl_loader_service();
@@ -29,5 +33,7 @@ fidl::WireSyncClient<fuchsia_opencl_loader::Loader>& get_opencl_loader_service()
 // Returns a singleton handle to the device fs retrieved from
 // fuchsia.opencl.loader/Loader.ConnectToDeviceFs. Does not transfer ownership.
 zx_handle_t get_device_fs();
+
+}
 
 #endif  // THIRD_PARTY_OPENCL_ICD_LOADER_LOADER_FUCHSIA_LOADER_SERVICE_H_

@@ -17,10 +17,19 @@
 import("//build/cpp/sdk_shared_library.gni")
 import("//build/sdk/sdk_documentation.gni")
 
-source_set("opencl_dlopen") {
+source_set("opencl_fuchsia") {
+
+  include_dirs = [
+    "../loader",
+    "../loader/fuchsia",
+  ]
+
+  defines = [ "CL_TARGET_OPENCL_VERSION=300" ]
+
   sources = [
     "../loader/fuchsia/dlopen_fuchsia.cc",
     "../loader/fuchsia/dlopen_fuchsia.h",
+    "../loader/fuchsia/icd_fuchsia.cc",
     "../loader/fuchsia/loader_service.cc",
     "../loader/fuchsia/loader_service.h",
   ]
@@ -31,6 +40,8 @@ source_set("opencl_dlopen") {
     "//zircon/system/ulib/service:service-llcpp",
     "//zircon/system/ulib/syslog",
   ]
+
+  public_deps = [ "//third_party/OpenCL-Headers:opencl_headers" ]
 }
 
 source_set("opencl_icd") {
@@ -38,8 +49,11 @@ source_set("opencl_icd") {
 
   defines = [ "CL_TARGET_OPENCL_VERSION=300" ]
 
+  configs -= [ "//build/config:symbol_visibility_hidden" ]
+
   sources = [
     "../loader/adapters.h",
+    "../loader/icd.c",
     "../loader/icd.h",
     "../loader/icd_dispatch.c",
     "../loader/icd_dispatch.h",
@@ -56,13 +70,8 @@ sdk_shared_library("OpenCL") {
   libcxx_linkage = "static"
   no_headers = true
 
-  include_dirs = [
-    "loader",
-    "loader/fuchsia",
-  ]
-
   deps = [
-    ":opencl_dlopen",
+    ":opencl_fuchsia",
     ":opencl_icd",
     "//sdk/lib/fdio",
   ]
