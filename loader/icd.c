@@ -318,6 +318,7 @@ Done:
 }
 #endif // defined(CL_ENABLE_LAYERS)
 
+#if !defined(__Fuchsia__)
 // Get next file or dirname given a string list or registry key path.
 // Note: the input string may be modified!
 static char *loader_get_next_path(char *path) {
@@ -357,6 +358,7 @@ void khrIcdVendorsEnumerateEnv(void)
         khrIcd_free_getenv(icdFilenames);
     }
 }
+#endif
 
 #if defined(CL_ENABLE_LAYERS)
 void khrIcdLayersEnumerateEnv(void)
