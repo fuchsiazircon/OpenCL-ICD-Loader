@@ -64,8 +64,8 @@ static void *dlopen_using_vmo(const char *name, int mode) {
 static void *dlopen_from_opencl_loader(const char *name, int mode) {
   // Connect to the opencl loader service to request this library.
 
-  auto &loader_svc = get_opencl_loader_service();
-  if (!loader_svc.client_end()) {
+  auto &loader_svc = opencl_loader::get_opencl_loader_service();
+  if (!loader_svc.is_valid()) {
     snprintf(g_error, sizeof(g_error),
              "libopencl.so:dlopen_fuchsia: no connection to loader svc\n");
     return nullptr;
