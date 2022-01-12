@@ -16,6 +16,24 @@
       "message": "Please add a TODO here about adding a real implementation.",
       "revId": "b186b4598ceb2782ae5f1ee9f98859d45f6741e9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16d8e21e_df6934f5",
+        "filename": "loader/fuchsia/icd_fuchsia.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2022-01-12T21:03:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "111b2cc8_3290ad42",
+      "revId": "b186b4598ceb2782ae5f1ee9f98859d45f6741e9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
