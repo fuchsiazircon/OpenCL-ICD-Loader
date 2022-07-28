@@ -18,7 +18,6 @@ import("//build/cpp/sdk_shared_library.gni")
 import("//build/sdk/sdk_documentation.gni")
 
 source_set("opencl_fuchsia") {
-
   include_dirs = [
     "../loader",
     "../loader/fuchsia",
@@ -35,7 +34,7 @@ source_set("opencl_fuchsia") {
   ]
 
   deps = [
-    "//sdk/fidl/fuchsia.opencl.loader:fuchsia.opencl.loader_llcpp",
+    "//sdk/fidl/fuchsia.opencl.loader:fuchsia.opencl.loader_cpp_wire",
     "//sdk/lib/fdio",
     "//zircon/system/ulib/service:service-llcpp",
     "//zircon/system/ulib/syslog",
