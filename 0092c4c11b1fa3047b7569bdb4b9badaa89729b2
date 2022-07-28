@@ -34,6 +34,24 @@
       "parentUuid": "e690beb9_2f79106c",
       "revId": "0092c4c11b1fa3047b7569bdb4b9badaa89729b2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7adb131c_6b0cd9b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2022-07-28T21:36:44Z",
+      "side": 1,
+      "message": "I don\u0027t think this repo has been rolled since it was added (at integration commit 08d7ca069284b7c4f84a53003cd17f7dedf97d89); you can just modify the hash in integration/fuchsia/third_party/flower and use a \"[opencl]\" tag on the commit message.",
+      "parentUuid": "2179282e_8ed9bf7d",
+      "revId": "0092c4c11b1fa3047b7569bdb4b9badaa89729b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
