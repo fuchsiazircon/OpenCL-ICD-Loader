@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6bd63e3_948c53ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31447
+      },
+      "writtenOn": "2022-07-28T23:50:05Z",
+      "side": 1,
+      "message": "Last CL needed for OpenCL-ICD. Will roll things after this lands.",
+      "revId": "f5196b6c237c555a3eed7ca66738d5292ef4e6ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
