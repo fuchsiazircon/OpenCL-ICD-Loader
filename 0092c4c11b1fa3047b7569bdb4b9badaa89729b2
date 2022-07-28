@@ -16,6 +16,24 @@
       "message": "FYI there\u0027s no roller for this, so it needs to be rolled manually.",
       "revId": "0092c4c11b1fa3047b7569bdb4b9badaa89729b2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2179282e_8ed9bf7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31447
+      },
+      "writtenOn": "2022-07-28T21:32:06Z",
+      "side": 1,
+      "message": "Gotcha. If you could kindly point me to a CL that did that for reference that will be much appreciated.",
+      "parentUuid": "e690beb9_2f79106c",
+      "revId": "0092c4c11b1fa3047b7569bdb4b9badaa89729b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ],
   "submitRequirementResults": [
