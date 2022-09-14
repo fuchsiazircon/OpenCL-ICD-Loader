@@ -47,7 +47,7 @@ void connect_to_opencl_loader_svc() {
         FX_LOGF(ERROR, kTag, "connect_to_opencl_loader_svc: Failed to connect to loader service: %s", client_end.status_string());
         return;
     }
-    auto client = fidl::BindSyncClient(std::move(*client_end));
+    auto client = fidl::WireSyncClient(std::move(*client_end));
     auto feature_result = client->GetSupportedFeatures();
     fuchsia_opencl_loader::wire::Features features;
     if (!feature_result.ok()) {
