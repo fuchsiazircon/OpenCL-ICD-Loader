@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b94d6c5_f2932c76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2022-10-25T05:02:39Z",
+      "side": 1,
+      "message": "I think this repo doesn\u0027t have an autoroller so you\u0027ll have to change the integration jiri manifest to use the new commit hash after you merge.\nIf you have trouble doing this, ping me and I\u0027ll help you out.",
+      "revId": "4ff1caf7cc8c068d852b97f988c6adcfda7a6144",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
