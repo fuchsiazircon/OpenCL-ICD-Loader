@@ -75,7 +75,10 @@ sdk_shared_library("OpenCL") {
     "//sdk/lib/fdio",
   ]
 
-  runtime_deps = [ "//sdk/lib/fdio:fdio_sdk" ]
+  runtime_deps = [
+    "//sdk/lib/fdio:fdio_sdk",
+    "//sdk/lib/svc:svc_sdk",
+  ]
 }
 
 group("fuchsia") {
