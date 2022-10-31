@@ -35,8 +35,8 @@ source_set("opencl_fuchsia") {
 
   deps = [
     "//sdk/fidl/fuchsia.opencl.loader:fuchsia.opencl.loader_cpp_wire",
+    "//sdk/lib/component/cpp/incoming",
     "//sdk/lib/fdio",
-    "//sdk/lib/sys/component/cpp",
     "//zircon/system/ulib/syslog",
   ]
 
@@ -75,10 +75,7 @@ sdk_shared_library("OpenCL") {
     "//sdk/lib/fdio",
   ]
 
-  runtime_deps = [
-    "//sdk/lib/fdio:fdio_sdk",
-    "//sdk/lib/svc:svc_sdk",
-  ]
+  runtime_deps = [ "//sdk/lib/fdio:fdio_sdk" ]
 }
 
 group("fuchsia") {
