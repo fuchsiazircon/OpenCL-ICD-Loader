@@ -35,7 +35,7 @@ source_set("opencl_fuchsia") {
 
   deps = [
     "//sdk/fidl/fuchsia.opencl.loader:fuchsia.opencl.loader_cpp_wire",
-    "//sdk/lib/component/cpp/incoming",
+    "//sdk/lib/component/incoming/cpp",
     "//sdk/lib/fdio",
     "//zircon/system/ulib/syslog",
   ]
