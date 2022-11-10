@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fd86911_da543f6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2022-11-10T04:18:25Z",
+      "side": 1,
+      "message": "Do you understand the one definition issue that you encountered previously? Can you confirm that you\u0027re not reintroducing the same issue?",
+      "revId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
