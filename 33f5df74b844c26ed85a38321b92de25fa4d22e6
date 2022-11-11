@@ -35,5 +35,238 @@
       "revId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
+  ],
+  "submitRequirementResults": [
+    {
+      "submitRequirement": {
+        "name": "API-Review",
+        "description": {
+          "value": "Submit requirement for API-Review"
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "path:\"^(~(@\\\\.test\\\\.(api|fidl)))\u0026@\\\\.(api|fidl)\""
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "label:API-Review\u003dMAX AND -label:API-Review\u003dMIN"
+        },
+        "overrideExpression": {
+          "value": {
+            "expressionString": "is:pure-revert"
+          }
+        },
+        "allowOverrideInChildProjects": true
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"path:\"^(~(@\\\\.test\\\\.(api|fidl)))&@\\\\.(api|fidl)\""},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["path:\"^(~(@\\\\.test\\\\.(api|fidl)))&@\\\\.(api|fidl)\""]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"label:API-Review=MAX AND -label:API-Review=MIN"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {
+        "value": {"expression":{"expressionString":"is:pure-revert"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Bug-Footer",
+        "description": {
+          "value": "Patches are not submittable if they are missing a Bug or a Fixed footer."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "branch:\"^refs/heads/releases/@\""
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "hasfooter:\"Bug\" OR hasfooter:\"Fixed\""
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"branch:\"^refs/heads/releases/@\""},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["branch:\"^refs/heads/releases/@\""]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"hasfooter:\"Bug\" OR hasfooter:\"Fixed\""},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Code-Review",
+        "description": {
+          "value": "Submit requirement for Code-Review"
+        },
+        "applicabilityExpression": {},
+        "submittabilityExpression": {
+          "expressionString": "-label:Code-Review\u003dMIN AND label:Code-Review\u003dMAX,user\u003dnon_uploader"
+        },
+        "overrideExpression": {
+          "value": {
+            "expressionString": "uploader:19029 OR uploader:31893 OR uploader:32258 OR uploader:35751"
+          }
+        },
+        "allowOverrideInChildProjects": true
+      },
+      "applicabilityExpressionResult": {},
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"-label:Code-Review=MIN AND label:Code-Review=MAX,user=non_uploader"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["label:Code-Review=MAX,user=non_uploader"],"failingAtoms":["label:Code-Review=MIN"]}
+      },
+      "overrideExpressionResult": {
+        "value": {"expression":{"expressionString":"uploader:19029 OR uploader:31893 OR uploader:32258 OR uploader:35751"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["uploader:19029","uploader:31893","uploader:32258","uploader:35751"]}
+      },
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Commit-Message-Has-Tags",
+        "description": {
+          "value": "Patches are not submittable if they are missing a [tag]."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "-message:\"^\\\\[@\\\\]@\" AND ((project:experiences OR project:fuchsia OR project:infra/infra) AND -branch:refs/meta/config)"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:false"
+        },
+        "overrideExpression": {
+          "value": {
+            "expressionString": "is:pure-revert OR message:\"^(Reland|Revert)@\""
+          }
+        },
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"-message:\"^\\\\[@\\\\]@\" AND ((project:experiences OR project:fuchsia OR project:infra/infra) AND -branch:refs/meta/config)"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":["message:\"^\\\\[@\\\\]@\""],"failingAtoms":["branch:refs/meta/config","project:experiences","project:fuchsia","project:infra/infra"]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:false"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {
+        "value": {"expression":{"expressionString":"is:pure-revert OR message:\"^(Reland|Revert)@\""},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "No-Patches-File",
+        "description": {
+          "value": "Patches are not submittable if they have patches.json or package_overrides.json in the root of the repo."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "file:\"^((patches\\\\.json)|(package_overrides\\\\.json))\""
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:false"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"file:\"^((patches\\\\.json)|(package_overrides\\\\.json))\""},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["file:\"^((patches\\\\.json)|(package_overrides\\\\.json))\""]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:false"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Release-Approval",
+        "description": {
+          "value": "Submit requirement for Release-Approval"
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "branch:\"^refs/heads/releases/@\""
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "label:Release-Approval\u003dMAX AND -label:Release-Approval\u003dMIN"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"branch:\"^refs/heads/releases/@\""},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["branch:\"^refs/heads/releases/@\""]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"label:Release-Approval=MAX AND -label:Release-Approval=MIN"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Review-Enforcement",
+        "description": {
+          "value": "Two Google employees must approve the change. Uploading the change or voting positively on Code-Review count as approval."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "is:review-enforced_gerrit"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:review-enforcement-satisfied_gerrit"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:review-enforced_gerrit"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["is:review-enforced_gerrit"],"failingAtoms":[]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:review-enforced_gerrit"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:review-enforcement-satisfied_gerrit"]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "33f5df74b844c26ed85a38321b92de25fa4d22e6",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {
+        "value": true
+      }
+    }
   ]
 }
