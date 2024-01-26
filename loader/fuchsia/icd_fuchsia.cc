@@ -44,7 +44,7 @@ void khrIcdOsVendorsEnumerate(void)
         return;
     }
 
-    // TODO(fxbug.dev/91413): Get the library name from the loader_service.
+    // TODO(fxbug.dev/42172974): Get the library name from the loader_service.
     khrIcdVendorAdd("libopencl_fake.so");
 }
 
